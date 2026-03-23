@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ตรวจอุณหภูมิร่างกาย</string>
+    <string name="input_hint">กรอกอุณหภูมิ เช่น 37.5</string>
+    <string name="check_button">ตรวจสอบ</string>
+    <string name="exit_button">ออกจากแอป</string>
+    <string name="change_lang">เปลี่ยนภาษา</string>
+    <string name="student_info">ชื่อ:เจตพิพัฒน์ มะโนรัตน์  รหัส:6704101392</string>
+</resources>

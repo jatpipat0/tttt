@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Temperature Checker</string>
+    <string name="input_hint">Enter temperature e.g. 37.5</string>
+    <string name="check_button">Check</string>
+    <string name="exit_button">Exit</string>
+    <string name="change_lang">Change Language</string>
+    <string name="student_info">Name:Jatpipat Manorat  ID:6704101392</string>
+</resources>
